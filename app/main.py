@@ -12,7 +12,7 @@ from pydantic import BaseModel
 from typing import Optional
 from dotenv import load_dotenv
 
-from llm_service import LLMService
+from app.llm_service import LLMService
 
 # Load environment variables
 load_dotenv()
@@ -109,7 +109,7 @@ if __name__ == "__main__":
     import uvicorn
     # uvicorn is an ASGI server that supports async
     uvicorn.run(
-        "main:app",
+        "app.main:app",
         host="0.0.0.0",
         port=8000,
         reload=True  # Development mode: auto-reload on file changes
