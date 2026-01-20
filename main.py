@@ -10,10 +10,9 @@ This file demonstrates core FastAPI concepts:
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 from typing import Optional
-import os
 from dotenv import load_dotenv
 
-from llm_service import LLMService, MockLLMService
+from llm_service import LLMService
 
 # Load environment variables
 load_dotenv()

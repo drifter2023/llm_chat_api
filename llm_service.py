@@ -6,7 +6,6 @@ Supports OpenAI API and Ollama.
 """
 
 import os
-from typing import Optional
 
 
 class LLMService:
@@ -101,13 +100,12 @@ class MockLLMService:
         self,
         prompt: str,
         model: str = "mock-model",
-        max_tokens: int = 1000  # noqa: ARG002
+        max_tokens: int = 1000
     ) -> dict:
         """Mock LLM response"""
-        _ = max_tokens  # unused but kept for API compatibility
         return {
             "text": f"[Mock Response] You said: {prompt}",
-            "model": model,
+            "model": "mock-model",
             "usage": {
                 "prompt_tokens": len(prompt.split()),
                 "completion_tokens": 10,
